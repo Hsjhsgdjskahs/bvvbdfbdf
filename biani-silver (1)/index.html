@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Biani Silver</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;700&family=Vazirmatn:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --color-gold: #c9b068;
+        --color-gold-dark: #a88c3d;
+        --color-glow: rgba(201, 176, 104, 0.3);
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        transition: background-color 0.3s ease, color 0.3s ease;
+      }
+      body.font-fa {
+        font-family: 'Vazirmatn', sans-serif;
+      }
+      h1, h2, h3, h4, h5, h6, .font-serif {
+        font-family: 'Playfair Display', serif;
+      }
+      body.font-fa h1, body.font-fa h2, body.font-fa h3, body.font-fa h4, body.font-fa h5, body.font-fa h6, body.font-fa .font-serif {
+        font-family: 'Vazirmatn', serif;
+        font-weight: 700;
+      }
+      @keyframes fade-in {
+        from { opacity: 0; transform: scale(0.98); }
+        to { opacity: 1; transform: scale(1); }
+      }
+      .animate-fade-in {
+        animation: fade-in 0.4s ease-in-out;
+      }
+      
+      /* Scroll Trigger Animation Utilities */
+      .scroll-trigger {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      }
+      .scroll-trigger.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      
+      /* Accessibility Focus Ring */
+      .focus-ring:focus-visible {
+        outline: 2px solid transparent;
+        outline-offset: 2px;
+        box-shadow: 0 0 0 2px #fafaf9, 0 0 0 4px var(--color-gold-dark);
+      }
+
+      /* Word-by-word animation */
+      .animate-word-reveal > span {
+        display: inline-block;
+        opacity: 0;
+        transform: translateY(20px);
+        animation: reveal-word 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+      }
+      @keyframes reveal-word {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      
+      /* Heartbeat animation */
+      @keyframes heartbeat {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.2); }
+        100% { transform: scale(1); }
+      }
+      .animate-heartbeat {
+        animation: heartbeat 0.5s ease-in-out;
+      }
+      
+      /* Shimmer effect for footer */
+      .shimmer-text {
+        background: linear-gradient(90deg, #44403c, #a8a29e, #44403c);
+        background-size: 200% 100%;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: shimmer 5s infinite linear;
+      }
+      html.dark .shimmer-text {
+        background: linear-gradient(90deg, #a8a29e, #e7e5e4, #a8a29e);
+        background-size: 200% 100%;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      @keyframes shimmer {
+        from { background-position: 200% 0; }
+        to { background-position: -200% 0; }
+      }
+
+      /* Product Card Glow */
+      .product-card-glow {
+        transition: box-shadow 0.3s ease-in-out;
+      }
+      .product-card-glow:hover {
+        box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.1), 0 0 0 4px var(--color-glow);
+      }
+      html.dark .product-card-glow:hover {
+         box-shadow: 0 10px 25px -5px rgba(0,0,0,0.2), 0 8px 10px -6px rgba(0,0,0,0.2), 0 0 0 4px var(--color-glow);
+      }
+
+      /* Nav Link Underline */
+      .nav-link-underline {
+        position: relative;
+        text-decoration: none;
+      }
+      .nav-link-underline::after {
+        content: '';
+        position: absolute;
+        width: 100%;
+        transform: scaleX(0);
+        height: 2px;
+        bottom: -4px;
+        left: 0;
+        background-color: var(--color-gold-dark);
+        transform-origin: bottom right;
+        transition: transform 0.4s cubic-bezier(0.86, 0, 0.07, 1);
+      }
+      html[dir="rtl"] .nav-link-underline::after {
+        transform-origin: bottom left;
+      }
+      .nav-link-underline:hover::after {
+        transform: scaleX(1);
+        transform-origin: bottom left;
+      }
+       html[dir="rtl"] .nav-link-underline:hover::after {
+        transform-origin: bottom right;
+      }
+      
+      /* Gold Glow Effect */
+      @keyframes gold-glow {
+        0% { box-shadow: 0 0 5px rgba(201, 176, 104, 0.3), 0 0 10px rgba(201, 176, 104, 0.2); }
+        50% { box-shadow: 0 0 15px rgba(201, 176, 104, 0.6), 0 0 25px rgba(201, 176, 104, 0.5); }
+        100% { box-shadow: 0 0 5px rgba(201, 176, 104, 0.3), 0 0 10px rgba(201, 176, 104, 0.2); }
+      }
+      .animate-gold-glow {
+        animation: gold-glow 2.5s ease-in-out infinite;
+      }
+
+      /* --- NEW ANIMATIONS --- */
+
+      /* Keyframes for new animations */
+      @keyframes subtle-float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-8px); }
+      }
+
+      @keyframes pulse-border {
+        0% { box-shadow: 0 0 0 0px var(--color-glow); }
+        50% { box-shadow: 0 0 0 6px rgba(201, 176, 104, 0); }
+        100% { box-shadow: 0 0 0 0px var(--color-glow); }
+      }
+
+      .animate-subtle-float {
+        animation: subtle-float 3s ease-in-out infinite;
+      }
+
+      /* Enhanced Primary Button Style */
+      .btn-primary-gradient {
+        background: linear-gradient(45deg, var(--color-gold) 0%, var(--color-gold-dark) 100%);
+        background-size: 200% auto;
+        transition: background-position 0.4s ease-in-out, transform 0.2s ease, box-shadow 0.3s ease;
+      }
+      .btn-primary-gradient:hover {
+        background-position: right center;
+      }
+
+      /* Enhanced Form Inputs */
+      .form-input {
+        display: block;
+        width: 100%;
+        padding: 0.5rem 0.75rem;
+        border-width: 1px;
+        border-color: #d6d3d1; /* stone-300 */
+        border-radius: 0.375rem;
+        background-color: #ffffff;
+        transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+      }
+      html.dark .form-input {
+        background-color: #292524; /* stone-800 */
+        border-color: #57534e; /* stone-600 */
+        color: #e7e5e4; /* stone-200 */
+      }
+      .form-input:focus {
+        outline: 2px solid transparent;
+        outline-offset: 2px;
+        border-color: var(--color-gold-dark);
+      }
+      /* Combine with focus-ring for accessibility */
+      .form-input.focus-ring:focus-visible, .form-input:focus {
+        box-shadow: 0 0 0 2px #fafaf9, 0 0 0 4px var(--color-gold);
+      }
+      html.dark .form-input.focus-ring:focus-visible, html.dark .form-input:focus {
+        box-shadow: 0 0 0 2px #1c1917, 0 0 0 4px var(--color-gold);
+      }
+
+      /* Story Reel Hover Animation */
+      .story-thumb:hover .story-border {
+        animation: pulse-border 1.5s infinite;
+      }
+      
+      /* Admin form-select */
+      html:not([dir='rtl']) .form-select { background-position: right 0.5rem center; } 
+      html[dir='rtl'] .form-select { background-position: left 0.5rem center; } 
+      .form-select { 
+        -webkit-appearance: none; -moz-appearance: none; appearance: none; 
+        background-image: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"><path stroke="%236b7280" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m6 8 4 4 4-4"/></svg>'); 
+        background-repeat: no-repeat; 
+        background-size: 1.5em 1.5em; 
+        padding-right: 2.5rem; 
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.544.0",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.3",
+    "uuid": "https://aistudiocdn.com/uuid@^13.0.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.21.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-stone-50 dark:bg-stone-900 text-stone-800 dark:text-stone-200">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,417 @@
+{
+    "common": {
+        "cancel": "Cancel",
+        "saveChanges": "Save Changes"
+    },
+    "header": {
+        "home": "Home",
+        "shop": "Shop",
+        "giftFinder": "Gift Finder",
+        "dreamPiece": "Dream Creator",
+        "visualSearch": "Visual Search",
+        "wishlist": "Wishlist",
+        "admin": "Admin",
+        "gallery": "Gallery"
+    },
+    "footer": {
+        "brand": "Biani Silver",
+        "tagline": "Crafting timeless elegance in sterling silver. Each piece tells a story, destined to become a cherished heirloom.",
+        "copyright": "© {{year}} Biani Silver. All rights reserved."
+    },
+    "homePage": {
+        "shopButton": "Shop The Collection",
+        "featuredTitle": "Featured Products",
+        "featuredSubtitle": "Curated selections of our finest work.",
+        "viewAll": "View All Products",
+        "whyUsTitle": "The Biani Difference",
+        "whyUsSubtitle": "Experience the commitment to quality and elegance.",
+        "feature1Title": "Exquisite Craftsmanship",
+        "feature1Desc": "Each piece is meticulously handcrafted by master artisans, ensuring unparalleled quality and attention to detail.",
+        "feature2Title": "Authenticity Guaranteed",
+        "feature2Desc": "We use only the finest, ethically sourced sterling silver and gemstones, certified for purity and quality.",
+        "feature3Title": "Insured Worldwide Shipping",
+        "feature3Desc": "Your timeless treasures are securely packaged and fully insured, arriving at your doorstep with care."
+    },
+    "productsPage": {
+        "title": "Our Collection",
+        "subtitle": "Browse our handcrafted silver pieces.",
+        "searchPlaceholder": "Search products...",
+        "priceLabel": "Price up to: ",
+        "categoryLabel": "Category",
+        "allCategory": "All",
+        "noProductsTitle": "No Products Found",
+        "noProductsSubtitle": "Try adjusting your filters to find what you're looking for."
+    },
+    "productCard": {
+        "viewDetails": "View Details",
+        "quickViewAria": "Quick view {{productName}}",
+        "wishlistAddAria": "Add {{productName}} to wishlist",
+        "wishlistRemoveAria": "Remove {{productName}} from wishlist"
+    },
+    "productDetailPage": {
+        "backToCollection": "Back to Collection",
+        "addToCart": "Add to Cart",
+        "getEngravingIdeas": "Get Engraving Ideas",
+        "arView": "View in Your Space",
+        "storyTitle": "A Touch of Magic",
+        "discoverStory": "Discover its Secret Story",
+        "generatingStory": "Weaving a tale...",
+        "storyError": "We couldn't conjure up a story at this moment. Please try again.",
+        "recommendationsTitle": "You Might Also Like",
+        "recommendationsError": "Could not load recommendations.",
+        "notFound": "Product not found.",
+        "aiEnhancementsTitle": "AI-Powered Enhancements",
+        "seoPreview": "SEO Preview"
+    },
+    "wishlist": {
+        "title": "Your Wishlist",
+        "subtitle": "Your collection of cherished items.",
+        "emptyTitle": "Your Wishlist is Empty",
+        "emptySubtitle": "Looks like you haven't added any items yet. Explore our collection to find something you love.",
+        "discoverButton": "Discover Products"
+    },
+    "quickView": {
+        "viewFullDetails": "View Full Product Details",
+        "closeAria": "Close quick view"
+    },
+    "visualSearch": {
+        "title": "Visual Search",
+        "subtitle": "Find similar items from our collection by uploading a photo.",
+        "uploadAria": "Upload an image",
+        "removeAria": "Remove image",
+        "uploadPrompt": "Click to upload or drag & drop",
+        "uploadConstraints": "PNG, JPG, WEBP (Max 2MB)",
+        "getStarted": "Upload an image of jewelry or silverware to get started.",
+        "searchButton": "Find Similar Items",
+        "loading": "Analyzing...",
+        "resultsTitle": "Analysis Results",
+        "noResults": "No matching products found based on the image analysis.",
+        "errorSize": "Image is too large. Please select a file smaller than 2MB.",
+        "errorUpload": "Please upload an image first.",
+        "errorAnalyze": "Failed to analyze image."
+    },
+    "giftFinder": {
+        "title": "Find The Perfect Gift",
+        "subtitle": "Let our AI assistant help you choose a memorable gift for any occasion.",
+        "occasionLabel": "What is the occasion?",
+        "selectOccasion": "Select an occasion...",
+        "occasions": {
+            "Anniversary": "Anniversary",
+            "Birthday": "Birthday",
+            "Wedding": "Wedding",
+            "ThankYou": "Thank You",
+            "JustBecause": "Just Because"
+        },
+        "recipientLabel": "Who is the gift for?",
+        "selectRecipient": "Select a recipient...",
+        "recipients": {
+            "PartnerSpouse": "Partner / Spouse",
+            "Friend": "Friend",
+            "FamilyMember": "Family Member",
+            "Colleague": "Colleague"
+        },
+        "priceRangeLabel": "What is your price range?",
+        "selectPriceRange": "Select a price range...",
+        "findButton": "Find Gift",
+        "searching": "Searching...",
+        "resultsTitle": "Our Recommendations",
+        "noResultsTitle": "No specific gifts found",
+        "noResultsSubtitle": "We couldn't find a perfect match. Try broadening your criteria or browse our full collection!",
+        "error": "Please fill out all fields to find the perfect gift.",
+        "searchError": "An error occurred while searching for gifts."
+    },
+    "reviewList": {
+        "title": "Customer Reviews",
+        "basedOn": "based on {{count}} review(s)",
+        "noReviewsTitle": "No reviews yet.",
+        "noReviewsSubtitle": "Be the first to share your thoughts!"
+    },
+    "reviewForm": {
+        "title": "Leave a Review",
+        "nameLabel": "Your Name",
+        "ratingLabel": "Your Rating",
+        "reviewLabel": "Your Review",
+        "submitButton": "Submit Review",
+        "error": "Please fill in all fields and provide a rating."
+    },
+    "assistant": {
+        "title": "Shopping Assistant",
+        "welcome": "Welcome to Biani Silver! How can I assist you in finding the perfect piece today?",
+        "placeholder": "Ask for a recommendation...",
+        "closeAria": "Close chat",
+        "sendAria": "Send message",
+        "hereAreTheItems": "\n Here are the items I found:",
+        "error": "I'm sorry, I encountered an issue. Please try again."
+    },
+    "careGuide": {
+        "title": "AI Product Care Guide",
+        "subtitle": "Have a question about caring for your {{productName}}? Ask our AI specialist.",
+        "exampleQuestions": "e.g., \"How do I polish this?\" or \"Can I put this in the dishwasher?\"",
+        "placeholder": "Ask a question...",
+        "askAria": "Ask care question",
+        "error": "I'm sorry, I couldn't retrieve care information right now."
+    },
+    "styleAdvisor": {
+        "title": "AI Style Advisor",
+        "subtitle": "Wondering if this piece will suit your home or wardrobe? Describe your style and get instant advice.",
+        "placeholder": "e.g., 'My dining room is minimalist with dark wood and brass accents.'",
+        "getAdviceButton": "Get Advice",
+        "loading": "Thinking...",
+        "thinking": "Consulting the muses...",
+        "uploadPhoto": "Upload Photo",
+        "changePhoto": "Change Photo",
+        "error": "Please describe your style or upload a photo first.",
+        "fetchError": "Could not get advice at this moment."
+    },
+    "engraving": {
+        "title": "Engraving Ideas",
+        "subtitle": "Here are a few AI-powered suggestions for your {{productName}}:",
+        "closeButton": "Close",
+        "closeAria": "Close engraving ideas",
+        "error": "Could not fetch suggestions."
+    },
+    "admin": {
+        "loading": "Loading context..."
+    },
+    "adminLogin": {
+        "title": "Admin Access",
+        "subtitle": "Please enter the password to manage the store.",
+        "passwordLabel": "Password",
+        "unlockButton": "Unlock",
+        "incorrectPassword": "Incorrect password.",
+        "or": "OR",
+        "biometricButton": "Sign in with Biometrics",
+        "noBiometric": "No biometric credential registered for this device.",
+        "biometricFailed": "Biometric sign-in failed. Please try again or use your password."
+    },
+    "adminDashboard": {
+        "title": "Admin Panel",
+        "subtitle": "Welcome, Administrator.",
+        "logout": "Logout",
+        "tabs": {
+            "dashboard": "Dashboard",
+            "products": "Products",
+            "orders": "Orders",
+            "reviews": "Reviews",
+            "marketing": "Marketing",
+            "contentStudio": "Content Studio",
+            "imageStudio": "Image Studio",
+            "settings": "Settings"
+        },
+        "deleteConfirm": "Are you sure you want to delete this product?"
+    },
+    "summary": {
+        "title": "Store Overview",
+        "totalRevenue": "Total Revenue",
+        "totalProducts": "Total Products",
+        "totalOrders": "Total Orders",
+        "totalReviews": "Total Reviews",
+        "salesChartTitle": "Sales Last 30 Days",
+        "recentActivityTitle": "Recent Activity",
+        "newOrder": "New order from {{name}}.",
+        "newReview": "New review by {{name}}.",
+        "viewProduct": "view product",
+        "noRecentActivity": "No recent activity."
+    },
+    "salesInsights": {
+        "title": "AI Sales Insights",
+        "loading": "Analyzing sales data...",
+        "error": "Could not generate insights."
+    },
+    "productList": {
+        "title": "Manage Products",
+        "addNew": "Add New",
+        "image": "Image",
+        "productName": "Product Name",
+        "price": "Price",
+        "actions": "Actions",
+        "editAria": "Edit",
+        "deleteAria": "Delete"
+    },
+    "productForm": {
+        "editTitle": "Edit Product",
+        "addTitle": "Add New Product",
+        "closeAria": "Close form",
+        "nameLabel": "Product Name / Concept",
+        "generateDetailsTooltip": "Generate all product details from a concept/name",
+        "priceLabel": "Price",
+        "categoryLabel": "Category",
+        "descriptionLabel": "Description",
+        "metaDescriptionLabel": "Meta Description (for SEO)",
+        "generateMetaTooltip": "Generate SEO meta description from product name and description",
+        "imagesLabel": "Product Images",
+        "upload": "Upload",
+        "videoLabel": "Product Video (Optional)",
+        "uploadVideo": "Upload Video",
+        "engravableLabel": "This item is engravable",
+        "addProductButton": "Add Product",
+        "errors": {
+            "nameRequiredForGenerate": "Please enter a product concept or name to generate details.",
+            "generateFailed": "Failed to generate product details with AI.",
+            "oneImageRequired": "At least one image is required.",
+            "descRequiredForGenerate": "Product name and category are required to generate a description.",
+            "generateDescFailed": "Failed to generate description. Please try again.",
+            "imageRequiredForGenerate": "An image is required to generate a description from it.",
+            "generateDescFromImageFailed": "Failed to generate description from the image.",
+            "generateMetaFailed": "Failed to generate meta description.",
+            "metaRequiredForGenerate": "Product name and description are required to generate a meta description."
+        },
+        "generateButton": "Generate",
+        "generateFromImageButton": "From Image",
+        "generateDescriptionTooltip": "Generate description with AI from text",
+        "generateDescriptionFromImageTooltip": "Generate description with AI from first image"
+    },
+    "orderManagement": {
+        "title": "Order Management",
+        "orderId": "Order ID",
+        "customer": "Customer",
+        "date": "Date",
+        "total": "Total",
+        "status": "Status"
+    },
+    "reviewManagement": {
+        "title": "Review Management",
+        "deleteConfirm": "Are you sure you want to delete this review? This action cannot be undone.",
+        "unknownProduct": "Unknown Product",
+        "forProduct": "For:",
+        "onDate": "on",
+        "deleteAria": "Delete review by {{author}}",
+        "noReviews": "No reviews have been submitted yet."
+    },
+    "settings": {
+        "title": "Store Settings",
+        "welcomeTitle": "Homepage Welcome Message",
+        "welcomeSubtitle": "Customize the text displayed in the hero section of the homepage.",
+        "titleLabel": "Title",
+        "subtitleLabel": "Subtitle",
+        "savedMessage": "Settings saved!",
+        "aiGeneratorTitle": "AI Welcome Message Generator",
+        "aiGeneratorSubtitle": "Provide a few keywords and let AI create a new, engaging welcome message for you.",
+        "aiKeywordsPlaceholder": "e.g., autumn, cozy, new collection",
+        "aiGenerateButton": "Generate",
+        "errorKeywords": "Please enter some keywords.",
+        "errorGenerate": "Failed to generate message.",
+        "biometricTitle": "Biometric Authentication",
+        "biometricSubtitle": "Enable passwordless sign-in for this device using Face ID, Touch ID, or other security keys.",
+        "biometricUnsupported": "Biometric authentication is not supported on this browser or device.",
+        "biometricRegisterButton": "Register This Device",
+        "biometricRegistered": "Biometric authentication is registered and active for this device.",
+        "biometricRegisterError": "Registration failed. Please try again.",
+        "heroImageTitle": "Homepage Hero Image",
+        "heroImageSubtitle": "Change the main background image on your homepage.",
+        "currentImage": "Current Image",
+        "changeImageButton": "Change Image",
+        "resetToDefault": "Reset to Default"
+    },
+    "reviewSummary": {
+        "title": "AI Review Summary",
+        "pros": "Pros",
+        "cons": "Cons",
+        "error": "Could not generate review summary."
+    },
+    "historicalContext": {
+        "title": "Design Heritage",
+        "error": "Could not retrieve historical context."
+    },
+    "ethicalSourcing": {
+        "title": "Our Commitment",
+        "error": "Could not retrieve sourcing information."
+    },
+    "giftWrap": {
+        "title": "Luxury Gift Wrapping",
+        "subtitle": "Make it unforgettable. We suggest:",
+        "defaultSuggestion": "Our signature box tied with a satin ribbon."
+    },
+    "arModal": {
+        "title": "View in Your Space",
+        "placeholder": "Starting camera...",
+        "closeAria": "Close AR view",
+        "error": "Could not access camera. Please check permissions.",
+        "sizeLabel": "Size"
+    },
+    "gallery": {
+        "title": "From Our Customers",
+        "subtitle": "See how our timeless pieces have found their place in homes and hearts around the world. Real moments, captured by you.",
+        "shareTitle": "Share Your Style",
+        "shareSubtitle": "We love seeing how you style your Biani Silver pieces! Share your photo on Instagram with #BianiSilver for a chance to be featured.",
+        "shareButton": "Tag #BianiSilver"
+    },
+    "marketing": {
+        "title": "AI Marketing Assistant",
+        "subtitle": "Generate engaging social media posts for your products instantly.",
+        "productLabel": "Select a Product",
+        "platformLabel": "Select a Platform",
+        "generateButton": "Generate Post",
+        "loading": "Creating...",
+        "error": "Failed to generate post.",
+        "generatedPost": "Generated Post",
+        "suggestedHashtags": "Suggested Hashtags",
+        "copied": "Copied!"
+    },
+    "imageStudio": {
+        "title": "AI Image Studio",
+        "subtitle": "Enhance your product photos with generative AI.",
+        "uploadPrompt": "Click or drag to upload an image",
+        "uploadConstraints": "PNG, JPG, WEBP (Max 4MB)",
+        "promptLabel": "Describe the change you want to make:",
+        "promptPlaceholder": "e.g., 'place the locket on a velvet cushion', 'change the background to a marble countertop'",
+        "generateButton": "Generate",
+        "loading": "Enhancing...",
+        "original": "Original",
+        "generated": "Generated",
+        "download": "Download",
+        "error": "Failed to edit the image. Please try again.",
+        "errorSize": "Image is too large. Please select a file smaller than 4MB.",
+        "errorPrompt": "Please upload an image and describe the change you want."
+    },
+    "contentStudio": {
+        "title": "AI Content Studio",
+        "subtitle": "Generate compelling product content with a suite of AI tools.",
+        "productNameLabel": "Product Name",
+        "productNamePlaceholder": "e.g., 'Elegant Moonstone Locket'",
+        "categoryLabel": "Category",
+        "generateButton": "Generate Content",
+        "loading": "Generating...",
+        "error": "Please enter a product name.",
+        "errorGeneral": "Failed to generate content. Please try again.",
+        "descriptionTitle": "Generated Product Description",
+        "metaDescriptionTitle": "Generated Meta Description (SEO)",
+        "storyTitle": "Generated Product Story",
+        "copied": "Copied!",
+        "featuredStoryGeneratorTitle": "Featured Story Generator: Moonstone Silver Locket",
+        "generateLocketStoryButton": "Generate Story for Locket",
+        "generatingLocketStory": "Generating story...",
+        "locketStoryError": "Failed to generate story for the locket.",
+        "generatedLocketStoryTitle": "Generated Locket Story"
+    },
+    "customerPersonas": {
+        "title": "AI-Generated Customer Personas",
+        "loading": "Generating customer personas...",
+        "error": "Could not generate personas.",
+        "topCategories": "Top Categories"
+    },
+    "trendForecaster": {
+        "title": "AI Trend Forecast",
+        "loading": "Forecasting trends...",
+        "error": "Could not generate trend forecast."
+    },
+    "comparison": {
+        "compareProducts": "Compare Products",
+        "cancel": "Cancel Comparison",
+        "instructions": "Select 2 or 3 products to compare.",
+        "compareNow": "Compare",
+        "title": "Product Comparison",
+        "closeAria": "Close comparison",
+        "error": "Could not generate comparison."
+    },
+    "dreamPiece": {
+        "title": "Dream Piece Creator",
+        "subtitle": "Describe the silver piece you've always imagined, and let our AI bring your concept to life.",
+        "label": "Describe your dream piece:",
+        "placeholder": "e.g., 'A silver necklace with a small, minimalist wave pendant and a tiny sapphire.'",
+        "button": "Create My Piece",
+        "resultTitle": "Your Dream, Realized",
+        "error": "Please describe your dream piece.",
+        "errorGeneral": "Failed to create your dream piece concept. Please try again."
+    }
+}
